@@ -75,3 +75,4 @@ icybee@yeah.net
 4. Q: What framework do you use to write the ui?
    - A: I use QT 5.1.0 (opensourced edition) to build the GUI version. For the console version, I use Mingw + CMake.
 
+# texas-solver
