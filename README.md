@@ -76,3 +76,4 @@ icybee@yeah.net
    - A: I use QT 5.1.0 (opensourced edition) to build the GUI version. For the console version, I use Mingw + CMake.
 
 # texas-solver
+# texas-solver
